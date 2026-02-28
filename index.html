@@ -1,0 +1,39 @@
+
+<head>
+    <meta charset="UTF-8">
+    <title>Counter App</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="counter-box">
+        <h1>Counter App</h1>
+        <div id="count">0</div>
+
+        <button class="inc" onclick="increment()">+</button>
+        <button class="dec" onclick="decrement()">-</button>
+        <br><br>
+        <button class="reset" onclick="reset()">Reset</button>
+    </div>
+
+    <script>
+        let count = 0;
+
+        function increment() {
+            count++;
+            document.getElementById("count").innerText = count;
+        }
+
+        function decrement() {
+            count--;
+            document.getElementById("count").innerText = count;
+        }
+
+        function reset() {
+            count = 0;
+            document.getElementById("count").innerText = count;
+        }
+    </script>
+
+</body>
+</html>
